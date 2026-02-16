@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Red T-Shirt",
+    "category": "Clothing",
+    "price": 19.99,
+    "image": "images/red-t-shirt.webp"
+  },
+  {
+    "id": 2,
+    "title": "Blue Jeans",
+    "category": "Clothing",
+    "price": 39.99,
+    "image": "images/blue-jeans.webp"
+  },
+  {
+    "id": 3,
+    "title": "Sneakers",
+    "category": "Footwear",
+    "price": 59.99,
+    "image": "images/sneakers.jpeg"
+  },
+  {
+    "id": 4,
+    "title": "Wrist Watch",
+    "category": "Accessories",
+    "price": 99.99,
+    "image": "images/watch.jpeg"
+  },
+  {
+    "id": 5,
+    "title": "Cap",
+    "category": "Accessories",
+    "price": 14.99,
+    "image": "images/cap.jpeg"
+  }
+]
